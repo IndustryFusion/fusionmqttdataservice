@@ -1,6 +1,6 @@
 cbor==1.0.0
 certifi==2026.11.20
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
 idna==3.20
 oisp==0.2.1
 paho-mqtt==1.6.1
