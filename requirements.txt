@@ -1,11 +1,11 @@
 cbor==1.0.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
-idna==3.20
+idna==3.22
 oisp==0.2.1
 paho-mqtt==1.6.1
 Pygments==2.21.0
 requests==2.34.2
 termcolor==2.5.0
-urllib3==2.8.0
-PyYAML==6.0.4
+urllib3==2.8.1
+PyYAML==6.0.5
